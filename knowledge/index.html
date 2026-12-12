@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Knowledge Portal — YUSEA</title>
+  <meta name="description" content="A living record of youth-led urbanism in Southeast Asia: themes, numbers and archive of YUSEA's work.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<!-- ==========================================================================
+     HALAMAN: KNOWLEDGE PORTAL (/knowledge/)
+     Bagian yang BOLEH diubah ditandai [EDITABLE].
+     Jangan ubah nama class, id, atau susunan tag — cukup teks, gambar, dan link.
+     Panduan lengkap + daftar semua konten: /CONTENT-GUIDE.md
+     ========================================================================== -->
+<a class="visually-hidden" href="#main">Skip to content</a>
+<!-- [EDITABLE] HEADER / MENU UTAMA -->
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="logo logo--light" href="../" aria-label="YUSEA — Young Urbanists of Southeast Asia, home"><span class="logo__mark" aria-hidden="true"><span class="logo__yu">YU</span><span class="logo__sea"><span class="s">S</span><span class="e">E</span><span class="a">A</span></span></span><span class="logo__text">Young Urbanists<br>of Southeast Asia</span></a>
+    <nav class="nav" aria-label="Main">
+        <a href="../about/">About Us</a>
+        <a href="../programs/">Flagship Programs</a>
+        <a href="../knowledge/" aria-current="page">Knowledge Portal</a>
+        <a href="../chapters/">Chapters</a>
+        <a href="../contact/">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn--primary btn--join" href="../contact/#get-involved">Join<span class="hide-xs">&nbsp;Network</span></a>
+      <button class="menu-toggle" type="button" aria-controls="mobile-menu" aria-expanded="false" data-menu-open><span class="visually-hidden">Open menu</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+    </div>
+  </div>
+</header>
+<div class="mobile-menu" id="mobile-menu" role="dialog" aria-modal="true" aria-label="Menu">
+  <div class="mobile-menu__top">
+    <a class="logo logo--light" href="../" aria-label="YUSEA — Young Urbanists of Southeast Asia, home"><span class="logo__mark" aria-hidden="true"><span class="logo__yu">YU</span><span class="logo__sea"><span class="s">S</span><span class="e">E</span><span class="a">A</span></span></span></a>
+    <button class="menu-toggle" type="button" style="display:inline-grid" data-menu-close><span class="visually-hidden">Close menu</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+  </div>
+  <nav aria-label="Mobile">
+    <a href="../about/">About Us</a>
+    <a href="../programs/">Flagship Programs</a>
+    <a href="../knowledge/" aria-current="page">Knowledge Portal</a>
+    <a href="../chapters/">Chapters</a>
+    <a href="../contact/">Contact</a>
+  </nav>
+  <a class="btn btn--primary" href="../contact/#get-involved">Join Network <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
+</div>
+
+<main id="main">
+<!-- [EDITABLE] HERO HALAMAN — breadcrumb, label, judul, deskripsi, foto latar.
+     Foto: assets/img/vietnam.jpg. -->
+<section class="page-hero">
+  <img class="page-hero__bg" src="../assets/img/vietnam.jpg" alt="" fetchpriority="high">
+  <div class="hero__motifs" aria-hidden="true">
+    <span class="shape shape--diamond grad-red" style="width:160px;height:160px;right:110px;top:240px"></span>
+    <span class="shape shape--circle fill-yellow" style="width:96px;height:96px;right:44px;top:150px"></span>
+    <span class="shape shape--pentagon grad-blue" style="width:150px;height:144px;right:260px;top:360px"></span>
+  </div>
+  <div class="container">
+    <div class="page-hero__content">
+      <p class="breadcrumb"><a href="../">Home</a> &nbsp;/&nbsp; Knowledge Portal</p>
+      <p class="eyebrow eyebrow--light eyebrow--yellow-marker">Knowledge Portal</p>
+      <h1 class="h1">A living record of <span class="text-yellow">youth-led urbanism</span> in Southeast Asia</h1>
+      <p class="lead">Our body of work — research, programs, events and publications — built across the Asia-Pacific since 2023. A resource for practitioners, institutions and partners who want to see youth-inclusive urban development in practice.</p>
+    </div>
+  </div>
+</section>
+
+<!-- [EDITABLE] TAB SECTION (navigasi dalam halaman ini).
+     Label tab boleh diubah; href harus sama dengan id section di bawah. -->
+<nav class="tabs" aria-label="On this page">
+  <div class="container">
+    <button class="tabs__toggle" type="button" aria-expanded="false" aria-controls="tabs-knowledge" data-tabs-toggle>
+      <span><span class="visually-hidden">On this page: </span><span data-tabs-current>What is the Knowledge Hub?</span></span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+    </button>
+    <div class="tabs__list" id="tabs-knowledge" data-tabs-list>
+      <a href="#hub" class="is-active">What is the Knowledge Hub?</a>
+      <a href="#cover">What We Cover</a>
+      <a href="#numbers">By the Numbers</a>
+      <a href="#archive">From the Archive</a>
+      <a href="#partner">Partner with YUSEA</a>
+    </div>
+  </div>
+</nav>
+
+<!-- [EDITABLE] WHAT IS THE KNOWLEDGE HUB — 2 paragraf + daftar 5 domain (01–05). -->
+<section class="section" id="hub">
+  <div class="container">
+    <div class="split">
+      <div class="stack">
+        <div class="section-heading"><p class="eyebrow">About the Hub</p><h2 class="h2">What is the Knowledge Hub?</h2></div>
+        <p>The Knowledge Hub is YUSEA's institutional memory. It organises our outputs across five domains into a structured archive that tracks what we have done, where, and with whom.</p>
+        <p>For partners and collaborators, it offers a transparent record of YUSEA's methodology, reach and thematic expertise. For our members, it is a foundation for the next phase of work.</p>
+      </div>
+      <div class="domains">
+        <span class="card__label" style="color:var(--red)">Five domains</span>
+        <div class="domain"><span class="icon-shape icon-shape--sm icon-shape--pentagon" style="--c:var(--blue)"></span>Programs<span>01</span></div>
+        <div class="domain"><span class="icon-shape icon-shape--sm icon-shape--diamond" style="--c:var(--red)"></span>Policy engagement<span>02</span></div>
+        <div class="domain"><span class="icon-shape icon-shape--sm icon-shape--circle" style="--c:var(--yellow)"></span>Training &amp; capacity building<span>03</span></div>
+        <div class="domain"><span class="icon-shape icon-shape--sm icon-shape--hexagon" style="--c:var(--blue)"></span>Publications<span>04</span></div>
+        <div class="domain"><span class="icon-shape icon-shape--sm icon-shape--gradient" style="--c:var(--blue)"></span>Research<span>05</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- [EDITABLE] WHAT WE COVER — tabel 8 thematic area.
+     Setiap baris = 1 tema + ringkasan kegiatan YUSEA di tema tersebut. -->
+<section class="section section--grey" id="cover">
+  <div class="container">
+    <div class="heading-row"><div class="section-heading"><p class="eyebrow">What We Cover</p><h2 class="h2">Eight thematic areas</h2><p>YUSEA's work spans eight thematic areas across Southeast Asia and the Asia-Pacific.</p></div><span class="tag" style="color:var(--muted)">Icons to be designed (KP-02)</span></div>
+    <div class="table" style="--cols:440px 1fr">
+      <div class="table__head table__head--blue"><span>Thematic area</span><span>What YUSEA has done</span></div>
+      <div class="table__row"><span class="table__title table__title--icon"><span class="icon-shape icon-shape--sm icon-shape--pentagon" style="--c:var(--blue)"></span>Urban Innovation &amp; Futures</span><span style="font-size:16px;line-height:1.6">Action research, youth workshops, and the URBANovation podcast and workshop series across Beijing, Jakarta and Singapore</span></div><div class="table__row"><span class="table__title table__title--icon"><span class="icon-shape icon-shape--sm icon-shape--circle" style="--c:var(--yellow)"></span>Youth Engagement &amp; Participation</span><span style="font-size:16px;line-height:1.6">Flagship mentorship programme, capacity-building sessions and community engagement initiatives across ASEAN</span></div><div class="table__row"><span class="table__title table__title--icon"><span class="icon-shape icon-shape--sm icon-shape--diamond" style="--c:var(--red)"></span>Urban Governance &amp; Policy</span><span style="font-size:16px;line-height:1.6">Panel representations at COP29, COP30, UCLG ASPAC, ASUF and regional sustainability forums</span></div><div class="table__row"><span class="table__title table__title--icon"><span class="icon-shape icon-shape--sm icon-shape--hexagon" style="--c:var(--blue)"></span>Knowledge Production &amp; Research</span><span style="font-size:16px;line-height:1.6">Peer-reviewed paper at UCLG ASPAC Congress 2025; Urban Co-Creation Framework; symposium proceedings</span></div><div class="table__row"><span class="table__title table__title--icon"><span class="icon-shape icon-shape--sm icon-shape--gradient" style="--c:var(--blue)"></span>City Transformation &amp; Heritage</span><span style="font-size:16px;line-height:1.6">City Transformation Series across Kuala Lumpur, Hong Kong and Hanoi; cultural heritage programming in Pok Fu Lam</span></div><div class="table__row"><span class="table__title table__title--icon"><span class="icon-shape icon-shape--sm icon-shape--circle" style="--c:var(--red)"></span>Capacity Building</span><span style="font-size:16px;line-height:1.6">COP30 training with YECAP; ASUF Youth Assembly workshop; Network Capacity Building series</span></div><div class="table__row"><span class="table__title table__title--icon"><span class="icon-shape icon-shape--sm icon-shape--diamond" style="--c:var(--yellow)"></span>Communications &amp; Outreach</span><span style="font-size:16px;line-height:1.6">Wrapped in a Banana Leaf — ongoing publication platform with 700+ Instagram followers and 80 Substack subscribers</span></div><div class="table__row"><span class="table__title table__title--icon"><span class="icon-shape icon-shape--sm icon-shape--pentagon" style="--c:var(--blue-1)"></span>Nature-Based Solutions</span><span style="font-size:16px;line-height:1.6">URBANovation FGD Beijing and podcast episodes on NbS and urban ecology</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- [EDITABLE] BY THE NUMBERS — 5 angka statistik.
+     Angka di .stat__value otomatis count-up saat masuk layar. -->
+<section class="section section--dark" id="numbers">
+  <span class="shape shape--hexagon grad-blue-dark-fade" style="width:360px;height:320px;right:-80px;top:-80px" aria-hidden="true"></span>
+  <div class="container">
+    <div class="section-heading section-heading--light"><p class="eyebrow eyebrow--light eyebrow--yellow-marker">By the Numbers</p><h2 class="h2">Our reach so far</h2></div>
+    <div class="grid grid-5">
+      <div class="stat"><span class="accent-bar accent-bar--sm" style="--c:var(--yellow)"></span><span class="stat__value">27+</span><span class="stat__label">Activities across programs, research, policy and publications</span></div>
+      <div class="stat"><span class="accent-bar accent-bar--sm" style="--c:var(--red)"></span><span class="stat__value">12</span><span class="stat__label">Countries and territories engaged across Asia-Pacific</span></div>
+      <div class="stat"><span class="accent-bar accent-bar--sm" style="--c:var(--blue-1)"></span><span class="stat__value">1000+</span><span class="stat__label">Young urbanists directly engaged across events, workshops and programs — and counting</span></div>
+      <div class="stat"><span class="accent-bar accent-bar--sm" style="--c:var(--yellow)"></span><span class="stat__value">30+</span><span class="stat__label">Institutional partners including UN agencies, governments and universities</span></div>
+      <div class="stat"><span class="accent-bar accent-bar--sm" style="--c:var(--red)"></span><span class="stat__value">1</span><span class="stat__label">Peer-reviewed framework published at a major intergovernmental congress</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- [EDITABLE] FROM THE ARCHIVE — filter + tabel publikasi.
+     Setiap baris punya data-type (publication/podcast/paper/brief/report)
+     yang dipakai tombol filter. Tambah baris dengan pola yang sama. -->
+<section class="section" id="archive">
+  <div class="container">
+    <div class="section-heading"><p class="eyebrow">Publications &amp; Outputs</p><h2 class="h2">From the Archive</h2><p>Selected reports, papers and publications produced by YUSEA and its partners.</p></div>
+    <div class="btn-row" style="gap:12px" role="group" aria-label="Filter by type">
+      <button class="filter-chip is-active" type="button" data-filter="all" aria-pressed="true">All</button>
+      <button class="filter-chip" type="button" data-filter="publication" aria-pressed="false">Publication</button>
+      <button class="filter-chip" type="button" data-filter="podcast" aria-pressed="false">Podcast</button>
+      <button class="filter-chip" type="button" data-filter="paper" aria-pressed="false">Academic Paper</button>
+      <button class="filter-chip" type="button" data-filter="brief" aria-pressed="false">Policy Brief</button>
+      <button class="filter-chip" type="button" data-filter="report" aria-pressed="false">Report</button>
+    </div>
+    <div class="table" style="--cols:1fr 200px 100px 180px 170px">
+      <div class="table__head"><span>Title</span><span>Type</span><span>Year</span><span>Region</span><span>Action</span></div>
+      <div class="table__row" data-type="publication"><span class="table__title" style="--c:var(--yellow)">Wrapped in a Banana Leaf Digital Anthology</span><span class="hide-sm">Publication</span><span class="hide-sm">2025</span><span class="hide-sm">Southeast Asia</span><a class="btn btn--outline btn--sm" href="#">Read <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></div><div class="table__row" data-type="podcast"><span class="table__title" style="--c:var(--red)">URBANovation Podcast Season 1</span><span class="hide-sm">Podcast Series</span><span class="hide-sm">2024</span><span class="hide-sm">Asia-Pacific</span><a class="btn btn--outline btn--sm" href="#">Listen <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></div><div class="table__row" data-type="paper"><span class="table__title" style="--c:var(--blue)">Urban Co-Creation Framework</span><span class="hide-sm">Academic Paper</span><span class="hide-sm">2025</span><span class="hide-sm">Asia-Pacific</span><a class="btn btn--outline btn--sm" href="#">Download <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></div><div class="table__row" data-type="brief"><span class="table__title" style="--c:var(--blue)">URBANovation Jakarta 2025 Policy Brief</span><span class="hide-sm">Policy Brief</span><span class="hide-sm">2025</span><span class="hide-sm">Indonesia</span><a class="btn btn--outline btn--sm" href="#">Request access <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></div><div class="table__row" data-type="report"><span class="table__title" style="--c:var(--yellow)">Annual Report 2024–2025</span><span class="hide-sm">Report</span><span class="hide-sm">2025</span><span class="hide-sm">Southeast Asia</span><a class="btn btn--outline btn--sm" href="#">Download <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></div>
+    </div>
+  </div>
+</section>
+
+<!-- [EDITABLE] PARTNER WITH YUSEA — judul, 2 paragraf, tombol Get in touch. -->
+<section class="section section--blue" id="partner">
+  <span class="shape shape--pentagon grad-blue-fade" style="width:380px;height:360px;right:-20px;top:40px" aria-hidden="true"></span>
+  <span class="shape shape--diamond fill-yellow" style="width:56px;height:56px;right:400px;top:300px" aria-hidden="true"></span>
+  <div class="container">
+    <div class="stack" style="max-width:800px">
+      <div class="section-heading section-heading--light"><p class="eyebrow eyebrow--light eyebrow--yellow-marker">Work With Us</p><h2 class="h2">Partner with YUSEA</h2></div>
+      <p style="color:rgba(255,255,255,.88)">YUSEA brings together a network of young urban practitioners, researchers and advocates with demonstrated experience in convening, research facilitation, policy communication and youth engagement across Southeast and East Asia.</p>
+      <p style="color:rgba(255,255,255,.88)">If your organisation is working on sustainable urbanisation, youth inclusion or urban governance in the Asia-Pacific and is looking for a knowledge partner — we'd like to hear from you.</p>
+      <div><a class="btn btn--white" href="../contact/#partnerships">Get in touch <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></div>
+    </div>
+  </div>
+</section>
+<div class="section--grey" style="padding:32px 0"><div class="container"><p class="small text-muted">The Knowledge Hub is updated periodically as YUSEA's work evolves. For specific output requests, methodology documentation or partnership inquiries, contact us directly.</p></div></div>
+</main>
+<!-- [EDITABLE] FOOTER — deskripsi, menu EXPLORE, PROGRAMS, CONNECT. -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="brand-stripe" aria-hidden="true"><span></span><span></span><span></span></div>
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="logo logo--light logo--lg" href="../" aria-label="YUSEA — Young Urbanists of Southeast Asia, home"><span class="logo__mark" aria-hidden="true"><span class="logo__yu">YU</span><span class="logo__sea"><span class="s">S</span><span class="e">E</span><span class="a">A</span></span></span></a>
+        <p>Young Urbanists of Southeast Asia — a pan-Southeast Asian network of young people interested in Southeast Asian urbanism.</p>
+      </div>
+      <div class="footer-col">
+        <h4>EXPLORE</h4>
+        <ul>
+          <li><a href="../about/">About Us</a></li>
+          <li><a href="../programs/">Flagship Programs</a></li>
+          <li><a href="../knowledge/">Knowledge Portal</a></li>
+          <li><a href="../chapters/">Chapters</a></li>
+          <li><a href="../contact/">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col footer-col--programs">
+        <h4>PROGRAMS</h4>
+        <ul>
+          <li><a href="../programs/#mentorship">Urban Mentorship</a></li>
+          <li><a href="../programs/#symposium">Annual Symposium</a></li>
+          <li><a href="../programs/#urbanovation">URBANovation</a></li>
+          <li><a href="../programs/#cop-tot">COP31 ToT</a></li>
+          <li><a href="../programs/#cop-tot">UNESCAP CED9</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>CONNECT</h4>
+        <ul>
+          <li><a href="../contact/">Email</a></li>
+          <li><a href="https://www.instagram.com/yusea.insights/" target="_blank" rel="noopener">Instagram @yusea.insights</a></li>
+          <li><a href="#" data-todo="ED-01 Substack link">Substack · Wrapped in a Banana Leaf</a></li>
+          <li><a href="https://www.linkedin.com/company/yusea/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://x.com/YUSEA_insights" target="_blank" rel="noopener">X @YUSEA_insights</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom"><span>Copyright © 2026 YUSEA. All Rights Reserved.</span><span>YUSEA.org</span></div>
+  </div>
+</footer>
+<script src="../assets/js/main.js" defer></script>
+</body>
+</html>

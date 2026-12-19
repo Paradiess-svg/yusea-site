@@ -77,14 +77,15 @@ Every link that still needs a real URL has `href="#"` and a `data-todo`
 attribute naming what it needs. Search the HTML for `data-todo` to find them all.
 The other placeholders:
 
-- Event and symposium photos, group photo (AB-01), board headshots (AB-06),
-  mentor and mentee quotes (FP-03)
-- Partner logos (AB-04), URBANovation logo (FP-04), social icons (GL-02),
-  thematic icons (KP-02), Theory of Change graphic (AB-02)
-- Emails: partnerships (GO-01), chapters (GO-02), recruitment (IA-01), general
-  (CM-02). **hello@yusea.org is a made-up placeholder.**
-- Chapter leads, descriptions and Instagram handles (GO-03 / GO-04), Facebook
-  link (CM-01), Substack link (ED-01), podcast link (CM-03)
+- Event photos marked "Photo TBC" in the Events Gallery, Theory of Change
+  graphic (AB-02), partner logos (AB-04), URBANovation logo (FP-04), social
+  icons (GL-02), thematic icons (KP-02)
+- The "Leave a message" form on `/contact/` is not connected to a mailbox yet
+  (`data-todo` on the `<form>`); other "Type of Message" options are unknown
+- Chapter Instagram handles for PH / ID / VN (GO-03), chapter emails (GO-02),
+  Viet Nam chapter lead, Substack link (ED-01), podcast link (CM-03)
 - Upcoming events list for the Calendar
 - `singapore-day.jpg` is only 720px wide. Swap in a larger hero photo (LP-01,
   at least 2400px wide).
+
+YUSEA has no Facebook page, so it is not linked anywhere.
